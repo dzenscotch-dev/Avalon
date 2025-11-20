@@ -1,0 +1,5 @@
+Init smoke report
+=================
+- npm install: blocked (registry 403 Forbidden via proxy)
+- npm run build: failed (next not found because dependencies unavailable)
+- npm test: failed (vitest not found because dependencies unavailable)
